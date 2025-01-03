@@ -2,7 +2,7 @@
 
 ## 1. Local Changes Pushed to GitHub and Merged
 - **Create Branch**: From `develop`, create a new branch (e.g., `release-2.4.2`).
-- **Update Version**: In `setup.py`, change `version="2.4.1"` to `version="2.4.2"`, then save the file.
+- **Update Version**: In `setup.py`, change version (e.g., `version="2.4.1"` to `version="2.4.2"`), then save the file.
 - **Push and PR**: Push the changes, create a pull request (PR) from your branch to `develop`, and merge it.
 
 ## 2. Draft Release and Publish
