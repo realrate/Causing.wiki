@@ -12,5 +12,5 @@
 
 ## 3. Verify Actions and Check URL
 - **Verify Actions**: Go to the **Actions** tab and check if the workflow completes successfully.
-- **Check URL**: Visit [PyPI - Causing](https://pypi.org/project/causing/2.4.2/) to verify the release.
+- **Check URL**: Visit PyPI - Causing url with latest version (e.g, https://pypi.org/project/causing/2.4.2/) to verify the release.
 
