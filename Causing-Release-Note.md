@@ -6,7 +6,7 @@
 - **Push and PR**: Push the changes, create a pull request (PR) from your branch to `develop`, and merge it.
 
 ## 2. Draft Release and Publish
-- **Draft Release**: Go to **Releases** on GitHub, click **Draft a new release**, and create a tag `v2.4.2`.
+- **Draft Release**: Go to **Releases** on GitHub, click **Draft a new release**, and create a tag (e.g., `v2.4.2`.)
 - **Generate Notes**: Click **Generate release notes**
 - **Publish Release**: Review the release notes, check **Set as the latest release**, then click **Publish release**.
 
